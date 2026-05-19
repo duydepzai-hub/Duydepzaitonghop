@@ -6,7 +6,7 @@ local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
 local KeyWindow = Rayfield:CreateWindow({
    Name = "Duydepzai Hub — Key System",
    LoadingTitle = "Đang kiểm tra hệ thống...",
-   LoadingSubtitle = "by ThaiAn",
+   LoadingSubtitle = "by duydepzai",
    ConfigurationSaving = { Enabled = false }
 })
 
@@ -28,7 +28,7 @@ KeyTab:CreateInput({
          -- 2. UI CHÀO MỪNG 1: CHẠY TỪ 0% ĐẾN 100% (ĐÚNG 5 GIÂY)
          -------------------------------------------------------------
          local WelcomeWindow = Rayfield:CreateWindow({
-            Name = "ThaiAn Hub — Welcome",
+            Name = "Duydepzai Hub — Welcome",
             LoadingTitle = "Chào mừng đến với DUYDEPZAI HUB",
             LoadingSubtitle = "Đang tải dữ liệu: 0%",
             ConfigurationSaving = { Enabled = false }
